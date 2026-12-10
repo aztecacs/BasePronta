@@ -1,0 +1,17 @@
+# Relatorio exportado de sistema legado
+// Gerado para demonstracao
+
+id_lote;cod_unidade;cod_unidade;unidade;qtd_itens;valor_operacao;data_movimento;ativo;observacao
+1001;00105;00105;"  Operacao Sul   ";12;"R$ 1.250,80";2026-11-03;sim;Entrega concluida sem ocorrencias
+1002;00210;00210;"  Operacao Norte ";8;"R$ 980,00";04/11/2026;nao;Chuva atrasou a coleta
+1003;00315;00315;"  Operacao Leste ";15;"US$ 4,500.90";2026-11-05;true;Compra internacional convertida
+1004;00420;00420;"  Operacao Oeste ";5;"R$ 1.120,00";31/02/2026;false;Data invalida na origem
+1005;00525;00525;"  Operacao Sul   ";NA;NA;2026-11-07;1;Campos numericos marcados como NA
+1001;00105;00105;"  Operacao Sul   ";12;"R$ 1.250,80";2026-11-03;sim;Entrega concluida sem ocorrencias
+1007;00735;00735;"  Operacao Leste ";6;"R$ 840,50";08/11/2026;0;Movimento normalizado
+1008;00840;00840;"  Operacao Norte ";20;"R$ 2.340,00";2026-11-09;sim;"Observacao com quebra
+de linha controlada"
+1009;00945;00945;"  Operacao Oeste ";9;"R$ 1.650,25";10/11/2026;sim;Conferencia ok
+1010;01050;01050;"  Operacao Sul   ";4;"R$ 510,00"
+1011;01155;01155;"  Operacao Leste ";11;"R$ 1.490,00";2026-11-12;nao;Registro com coluna extra;campo_sobrando
+1012;01260;01260;"  Operacao Oeste ";7;"R$ 1.095,30";13/11/2026;sim;Fechamento do lote

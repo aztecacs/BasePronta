@@ -1,0 +1,4 @@
+# O nucleo de ingestao (src/sniffer/) e perfilamento (src/analitica/) usa 100% Python stdlib.
+# Dependencias apenas para interface web (Streamlit) e leitura opcional de .env:
+streamlit>=1.50.0
+python-dotenv>=1.0.0

@@ -1,0 +1,40 @@
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Bancos locais SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Dados locais de entrada e saidas geradas (mantem apenas .gitkeep)
+data/entrada/*
+!data/entrada/.gitkeep
+data/saida/*
+!data/saida/.gitkeep
+
+# Python / ambientes virtuais / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs, temporarios e sistema operacional
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

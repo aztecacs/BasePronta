@@ -1,0 +1,13 @@
+pedido_id,data_pedido,regiao,categoria,cliente_ativo,quantidade,valor_total,observacao
+PED-1001,2026-11-01,Sudeste,Acessorios,sim,2,189.90,Entrega no prazo
+PED-1002,2026-11-02,Sul,Equipamentos,sim,1,450.00,Pedido confirmado
+PED-1003,2026-11-03,Nordeste,Servicos,nao,3,320.50,Cliente aguardando retorno
+PED-1004,2026-11-04,Norte,Acessorios,sim,4,210.00,Entrega expressa
+PED-1005,2026-11-05,Sudeste,Equipamentos,sim,1,480.00,Pagamento aprovado
+PED-1006,2026-11-06,Sul,Servicos,sim,2,275.00,Renovacao mensal
+PED-1007,2026-11-07,Nordeste,Acessorios,nao,1,120.00,Desconto promocional
+PED-1008,2026-11-08,Sudeste,Equipamentos,sim,12,18500.00,Compra corporativa de lote
+PED-1009,2026-11-09,Norte,Servicos,sim,2,,Valor pendente de faturamento
+PED-1010,2026-11-10,Sul,Acessorios,nao,3,260.40,Sem ocorrencias
+PED-1011,2026-11-11,Sudeste,Servicos,sim,1,390.00,Atendimento concluido
+PED-1012,2026-11-12,Nordeste,Equipamentos,sim,2,415.00,Envio concluido
