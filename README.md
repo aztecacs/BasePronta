@@ -12,7 +12,7 @@ Escolha o modo que melhor atende ao seu caso:
 
 | Modo | Para quem é | Como iniciar | Onde os dados ficam |
 |---|---|---|---|
-| **Nuvem** *(Streamlit Cloud)* | Testes rápidos sem instalar nada | Abrir a URL publicada da aplicação *(após deploy)* | Apenas na memória temporária da sessão (`MODO_NUVEM`) |
+| **Nuvem** *(Streamlit Cloud)* | Testes rápidos sem instalar nada | [baseprontabi.streamlit.app](https://baseprontabi.streamlit.app/) | Apenas na memória temporária da sessão (`MODO_NUVEM`) |
 | **Local com 2 cliques** | Uso no computador sem mexer no terminal | Windows: `iniciar.bat` \| Mac/Linux: `./iniciar.sh` | 100% locais (`data/validador.db` e `data/saida/`) |
 | **Manual / CLI** | Desenvolvedores e automações | `pip install -r requirements.txt` + `streamlit run src/app.py` ou `python src/main.py <csv>` | 100% locais (`data/validador.db` e `data/saida/`) |
 
